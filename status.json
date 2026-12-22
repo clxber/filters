@@ -7,8 +7,8 @@
   },
   "https:117.82.138.100:1080": {
     "success_days": 0,
-    "fail_days": 119,
-    "last_date": "2026-12-21",
+    "fail_days": 120,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "https:36.111.205.239:6666": {
@@ -42,9 +42,9 @@
     "valid_10_flag": false
   },
   "socks4:60.217.64.237:35292": {
-    "success_days": 1,
-    "fail_days": 0,
-    "last_date": "2026-12-21",
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.176.85.232:1080": {
@@ -101,16 +101,10 @@
     "last_date": "2026-11-30",
     "valid_10_flag": false
   },
-  "https:203.3.112.2:6666": {
-    "success_days": 0,
-    "fail_days": 11,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "socks4:183.6.57.161:5678": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:61.191.119.134:10800": {
@@ -133,8 +127,8 @@
   },
   "socks4:210.22.100.242:1080": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:180.158.166.144:4145": {
@@ -156,15 +150,15 @@
     "valid_10_flag": false
   },
   "socks4:27.115.33.94:4153": {
-    "success_days": 1,
-    "fail_days": 0,
-    "last_date": "2026-12-21",
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:124.128.149.84:8090": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:180.125.216.109:8118": {
@@ -205,8 +199,8 @@
   },
   "socks4:221.226.188.218:10800": {
     "success_days": 0,
-    "fail_days": 18,
-    "last_date": "2026-12-20",
+    "fail_days": 19,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:222.212.85.149:5678": {
@@ -217,8 +211,8 @@
   },
   "socks4:58.218.169.186:10800": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.176.85.238:1080": {
@@ -236,19 +230,13 @@
   "connect:101.251.204.174:8080": {
     "success_days": 10,
     "fail_days": 0,
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
     "valid_10_flag": true
   },
   "connect:123.119.25.143:8888": {
     "success_days": 0,
     "fail_days": 64,
     "last_date": "2026-11-16",
-    "valid_10_flag": false
-  },
-  "socks4:49.87.33.201:8989": {
-    "success_days": 0,
-    "fail_days": 6,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "socks5:221.176.85.234:1080": {
@@ -479,12 +467,6 @@
     "last_date": "2026-11-26",
     "valid_10_flag": false
   },
-  "connect:123.121.132.32:8888": {
-    "success_days": 0,
-    "fail_days": 54,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:221.221.150.139:8888": {
     "success_days": 0,
     "fail_days": 47,
@@ -495,12 +477,6 @@
     "success_days": 0,
     "fail_days": 69,
     "last_date": "2026-11-16",
-    "valid_10_flag": false
-  },
-  "connect:111.192.25.85:8888": {
-    "success_days": 0,
-    "fail_days": 38,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "connect:114.249.221.24:8888": {
@@ -559,8 +535,8 @@
   },
   "socks4:122.96.62.178:1080": {
     "success_days": 0,
-    "fail_days": 52,
-    "last_date": "2026-12-21",
+    "fail_days": 53,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.176.85.226:1080": {
@@ -709,8 +685,8 @@
   },
   "connect:103.85.173.82:8088": {
     "success_days": 0,
-    "fail_days": 13,
-    "last_date": "2026-12-21",
+    "fail_days": 14,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:59.36.172.219:5004": {
@@ -849,12 +825,6 @@
     "success_days": 0,
     "fail_days": 7,
     "last_date": "2026-11-02",
-    "valid_10_flag": false
-  },
-  "connect:111.192.50.153:8888": {
-    "success_days": 0,
-    "fail_days": 14,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "connect:123.121.142.252:8888": {
@@ -1071,12 +1041,6 @@
     "success_days": 0,
     "fail_days": 8,
     "last_date": "2026-11-13",
-    "valid_10_flag": false
-  },
-  "connect:111.192.62.111:8888": {
-    "success_days": 0,
-    "fail_days": 7,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "connect:111.192.48.64:8888": {
@@ -1475,18 +1439,6 @@
     "last_date": "2026-11-20",
     "valid_10_flag": false
   },
-  "connect:61.130.176.21:5715": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "socks4:180.125.38.126:8989": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "socks4:140.207.114.166:10080": {
     "success_days": 0,
     "fail_days": 8,
@@ -1511,36 +1463,6 @@
     "last_date": "2026-10-23",
     "valid_10_flag": false
   },
-  "connect:111.192.41.20:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.192.40.141:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:101.204.221.88:10808": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.192.42.67:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.192.44.13:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:111.192.42.92:8888": {
     "success_days": 0,
     "fail_days": 7,
@@ -1551,18 +1473,6 @@
     "success_days": 0,
     "fail_days": 6,
     "last_date": "2026-10-23",
-    "valid_10_flag": false
-  },
-  "connect:111.192.49.11:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.192.54.185:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "connect:111.192.54.5:8888": {
@@ -1595,30 +1505,6 @@
     "last_date": "2026-10-23",
     "valid_10_flag": false
   },
-  "connect:111.196.25.174:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.196.26.217:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.196.27.233:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:111.196.28.151:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:111.196.28.95:8888": {
     "success_days": 0,
     "fail_days": 7,
@@ -1631,28 +1517,10 @@
     "last_date": "2026-10-29",
     "valid_10_flag": false
   },
-  "connect:111.196.44.88:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:123.121.108.122:8888": {
     "success_days": 0,
     "fail_days": 13,
     "last_date": "2026-10-30",
-    "valid_10_flag": false
-  },
-  "connect:123.121.109.20:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:123.121.112.126:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "connect:123.121.132.234:8888": {
@@ -1667,64 +1535,16 @@
     "last_date": "2026-10-23",
     "valid_10_flag": false
   },
-  "connect:123.121.133.139:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:221.122.91.36:9480": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:123.121.96.173:8888": {
     "success_days": 0,
     "fail_days": 6,
     "last_date": "2026-10-23",
     "valid_10_flag": false
   },
-  "connect:123.121.97.74:8888": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
   "connect:221.221.144.98:8888": {
     "success_days": 0,
     "fail_days": 26,
     "last_date": "2026-11-16",
-    "valid_10_flag": false
-  },
-  "connect:61.130.176.21:4233": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:61.130.176.21:4966": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:61.130.176.21:5432": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:61.130.176.21:5893": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
-    "valid_10_flag": false
-  },
-  "connect:61.130.176.21:6298": {
-    "success_days": 0,
-    "fail_days": 5,
-    "last_date": "2026-10-22",
     "valid_10_flag": false
   },
   "socks4:221.225.48.82:8989": {
@@ -4069,8 +3889,8 @@
   },
   "connect:123.121.101.115:8888": {
     "success_days": 0,
-    "fail_days": 15,
-    "last_date": "2026-11-25",
+    "fail_days": 16,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:123.121.101.81:8888": {
@@ -7405,8 +7225,8 @@
   },
   "http:203.86.122.227:3128": {
     "success_days": 0,
-    "fail_days": 14,
-    "last_date": "2026-12-21",
+    "fail_days": 15,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:111.192.49.139:8888": {
@@ -7969,8 +7789,8 @@
   },
   "socks4:117.95.7.142:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:180.105.87.52:8989": {
@@ -8004,9 +7824,9 @@
     "valid_10_flag": false
   },
   "socks5:58.48.84.30:7302": {
-    "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "success_days": 1,
+    "fail_days": 0,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:49.87.198.38:8989": {
@@ -8077,8 +7897,8 @@
   },
   "connect:123.112.246.65:9000": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:36.112.125.156:3226": {
@@ -8089,260 +7909,326 @@
   },
   "socks4:106.110.146.108:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:180.105.87.23:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:221.225.48.99:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:49.87.33.27:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:221.225.48.92:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44030": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44037": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.225.48.81:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44067": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:49.87.33.15:8989": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44120": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44185": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44250": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:223.215.177.206:8089": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:58.220.95.18:10910": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:49.87.152.191:25151": {
     "success_days": 0,
-    "fail_days": 4,
-    "last_date": "2026-12-21",
+    "fail_days": 5,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:124.221.234.100:1080": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:49.82.52.47:8989": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:117.50.223.75:1080": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44006": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44025": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.225.48.104:8989": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:221.225.48.114:8989": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:49.74.19.241:8989": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44051": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44075": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:221.122.91.36:13066": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:49.87.198.108:8989": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:58.19.233.15:1080": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:58.220.95.30:10069": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:58.220.95.82:13776": {
     "success_days": 0,
-    "fail_days": 3,
-    "last_date": "2026-12-21",
+    "fail_days": 4,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:221.225.48.104:8989": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:222.184.87.71:8989": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:49.82.52.109:8989": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks4:49.82.173.38:8989": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "socks5:120.133.82.62:44013": {
     "success_days": 0,
-    "fail_days": 2,
-    "last_date": "2026-12-21",
+    "fail_days": 3,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:111.192.41.185:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:111.192.60.245:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:114.252.190.18:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:114.252.200.5:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:114.252.203.209:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:114.252.190.221:8888": {
     "success_days": 0,
-    "fail_days": 1,
-    "last_date": "2026-12-21",
+    "fail_days": 2,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   },
   "connect:111.192.46.163:8888": {
     "success_days": 0,
+    "fail_days": 2,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "socks5:49.74.19.242:8989": {
+    "success_days": 0,
     "fail_days": 1,
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "socks5:49.87.0.194:8989": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.249.230.150:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.252.207.231:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.249.218.115:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:58.220.95.43:11667": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.252.202.217:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.249.227.94:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:111.201.124.44:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:114.249.225.60:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
+    "valid_10_flag": false
+  },
+  "connect:123.115.236.135:8888": {
+    "success_days": 0,
+    "fail_days": 1,
+    "last_date": "2026-12-22",
     "valid_10_flag": false
   }
 }
